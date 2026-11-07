@@ -31,7 +31,7 @@ leaves.
 | **OpenSSF Scorecard** | Pushes to the default branch, branch protection rule changes, weekly, by hand | Scores the default branch's supply-chain posture; skipped on a private repository |
 | **Link check** | Weekly, by hand | Requests every external link of the Markdown files, over HTTPS only |
 | **Sync issue labels** | Pull requests and pushes that change the label files, by hand | Validates on pull requests; reconciles the live labels only on the default branch |
-| **Detect issue-label drift** | Daily, by hand; pull requests that change the label files | Compares the live labels with `.github/labels.json`, changing nothing; pull requests use offline fixtures |
+| **Detect issue-label drift** | Daily, by hand; pull requests that change the label files | Compares the live labels with `.github/labels.json`, changing nothing, and fails if the reconciler's plan on the same snapshot differs from its report; pull requests use offline fixtures |
 | **Issue triage** | Issue and milestone events, by hand | Audits every open issue ([triage rules](Issues-and-Pull-Requests#-triage-rules)); read-only |
 | **Keep milestones issue-only** | Pull-request events, a daily scan, by hand | Removes any milestone set on a pull request, and lists each removal |
 | **Release** | A pushed `vX.Y.Z` tag; by hand as a rehearsal | Verifies the tag, builds a reproducible source bundle, attests it where allowed and drafts the release ([Releasing](Releasing#-the-release-workflow)) |

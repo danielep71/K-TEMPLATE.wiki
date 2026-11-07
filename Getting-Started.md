@@ -25,7 +25,7 @@ needs a few steps in order. None of them runs on its own.
 | 1 | **Use this template** on GitHub | A new repository with the template's files |
 | 2 | Run `tools/initialize_repository.py` in a clean clone, review, commit | Files adapted to the new repository |
 | 3 | Enable Actions | **Repository integrity** passes on the default branch |
-| 4 | Run `tools/setup_repository.py` (preview, apply, check) and set the Actions settings by hand | Settings baseline applied and verified, with a dated record |
+| 4 | Run `tools/setup_repository.py` (preview, apply with the approved plan digest and a journal, check) and set the Actions settings by hand | Settings baseline applied and verified, with a dated record and the apply journal |
 | 5 | Run **Sync issue labels**; create milestones with due dates | The 20 labels live; milestones ready for triage |
 | 6 | Optionally, enable traffic collection | Daily traffic history and badges |
 | 7 | If Codex reviews your pull requests, create its environment | Reviews on pull requests |
@@ -95,11 +95,12 @@ or let the initializer do it.
 1. **Settings.** Once **Repository integrity** has succeeded on the current
    default-branch HEAD, preview, apply and verify the baseline. It needs
    Python 3.11+ and GitHub CLI authentication; applying needs administrator
-   access:
+   access, the `PLAN SHA-256` that the preview prints and a new journal path:
 
    ```sh
    python tools/setup_repository.py --repo OWNER/NEW-REPO
-   python tools/setup_repository.py --repo OWNER/NEW-REPO --apply
+   python tools/setup_repository.py --repo OWNER/NEW-REPO --apply \
+     --approve-plan PLAN_SHA256 --journal docs/repo_governance/settings-journal-YYYY-MM-DD.json
    python tools/setup_repository.py --repo OWNER/NEW-REPO --check \
      --report docs/repo_governance/SETTINGS_EVIDENCE.md \
      --evidence docs/repo_governance/settings-evidence-{date}.json
@@ -110,7 +111,9 @@ or let the initializer do it.
    [Repository Settings](Repository-Settings).
 2. **Labels.** Run **Actions → Sync issue labels → Run workflow** on the
    default branch. It installs the 20 labels of `.github/labels.json`, with
-   their descriptions and colours.
+   their descriptions and colours. Labels of your own go in an overlay of that
+   file, which you select there
+   ([Issues and Pull Requests](Issues-and-Pull-Requests#-labels)).
 3. **Assignee.** My GitHub account is the assignee in the four issue forms and
    in `.github/dependabot.yml`. If someone else looks after a generated
    repository, replace it in those five files; **Repository integrity** fails

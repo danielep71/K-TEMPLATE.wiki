@@ -24,9 +24,24 @@ exception.
 ## 🔖 Labels
 
 `.github/labels.json` defines **20 labels** and is authoritative: change it
-through a pull request. **Sync issue labels** installs them, refuses to delete
-a label still in use, and verifies the live result; **Detect issue-label
-drift** compares them daily without changing anything.
+through a pull request. Its catalogue has a `core` list, the 20 labels every
+repository shares, and optional `overlays`: named label sets, such as one per
+regulatory regime, that `selected_overlays` enables. The template defines no
+overlay and selects none, so the resolved catalogue is the core.
+Synchronization, drift detection and the triage check resolve the core plus
+the selected overlays; a name repeated across the core and an overlay, or an
+unknown or duplicated selection, is a validation error.
+
+**Sync issue labels** installs the resolved catalogue, refuses to delete a
+label still in use, and verifies the live result. **Detect issue-label drift**
+compares the live labels daily without changing anything, and cross-checks
+its report against the reconciler's own plan on the same snapshot: it writes
+the labels it read to a temporary file, runs `labels-sync.mjs --mode plan` on
+it, and fails if the two plans differ, with both plans in its evidence.
+
+To add labels in a generated repository, add them as an overlay, list its name
+in `selected_overlays`, then add each label to the guide's tables and update
+the counts to the resolved total; leave the `core` list as it is.
 
 | Group | Labels |
 | --- | --- |
