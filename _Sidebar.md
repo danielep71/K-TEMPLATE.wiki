@@ -1,4 +1,4 @@
-### 🧰 [MyTemplate](Home)
+### 🧰 [K-TEMPLATE](Home)
 
 **🧰 Using the template**
 
@@ -20,4 +20,4 @@
 
 ---
 
-📌 [Repository](https://github.com/danielep71/MyTemplate) · [README](https://github.com/danielep71/MyTemplate/blob/main/README.md) · [Release state](https://github.com/danielep71/MyTemplate/blob/main/RELEASING.md#current-status)
+📌 [Repository](https://github.com/danielep71/K-TEMPLATE) · [README](https://github.com/danielep71/K-TEMPLATE/blob/main/README.md) · [Release state](https://github.com/danielep71/K-TEMPLATE/blob/main/RELEASING.md#current-status)

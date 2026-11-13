@@ -9,8 +9,8 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [CONTRIBUTING.md › Local checks](https://github.com/danielep71/MyTemplate/blob/main/CONTRIBUTING.md#-local-checks)
-> and the workflows under [.github/workflows/](https://github.com/danielep71/MyTemplate/tree/main/.github/workflows)
+> 📌 **Guide, not policy.** [CONTRIBUTING.md › Local checks](https://github.com/danielep71/K-TEMPLATE/blob/main/CONTRIBUTING.md#-local-checks)
+> and the workflows under [.github/workflows/](https://github.com/danielep71/K-TEMPLATE/tree/main/.github/workflows)
 > govern; where this page differs, the repository wins.
 
 **What runs automatically, when, and how to run the same checks yourself.**
@@ -181,8 +181,8 @@ control tests reject floating and mixed versions.
 
 ## 📚 Sources
 
-- [CONTRIBUTING.md › Local checks](https://github.com/danielep71/MyTemplate/blob/main/CONTRIBUTING.md#-local-checks)
-- [README.md › Quality gates](https://github.com/danielep71/MyTemplate/blob/main/README.md#-quality-gates)
-- [.github/workflows/](https://github.com/danielep71/MyTemplate/tree/main/.github/workflows)
-- [docs/setup/REPOSITORY_SETUP.md › Maintain the baseline](https://github.com/danielep71/MyTemplate/blob/main/docs/setup/REPOSITORY_SETUP.md#-maintain-the-baseline)
-- [`tools/check_repository.py`](https://github.com/danielep71/MyTemplate/blob/main/tools/check_repository.py) docstring and `--help`
+- [CONTRIBUTING.md › Local checks](https://github.com/danielep71/K-TEMPLATE/blob/main/CONTRIBUTING.md#-local-checks)
+- [README.md › Quality gates](https://github.com/danielep71/K-TEMPLATE/blob/main/README.md#-quality-gates)
+- [.github/workflows/](https://github.com/danielep71/K-TEMPLATE/tree/main/.github/workflows)
+- [docs/setup/REPOSITORY_SETUP.md › Maintain the baseline](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/setup/REPOSITORY_SETUP.md#-maintain-the-baseline)
+- [`tools/check_repository.py`](https://github.com/danielep71/K-TEMPLATE/blob/main/tools/check_repository.py) docstring and `--help`

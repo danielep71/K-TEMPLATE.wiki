@@ -9,8 +9,8 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [SECURITY.md](https://github.com/danielep71/MyTemplate/blob/main/SECURITY.md)
-> and the [distribution review](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/DISTRIBUTION.md)
+> 📌 **Guide, not policy.** [SECURITY.md](https://github.com/danielep71/K-TEMPLATE/blob/main/SECURITY.md)
+> and the [distribution review](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/DISTRIBUTION.md)
 > govern; where this page differs, the repository wins.
 
 **How to report a vulnerability, what the code may do when it runs, and how
@@ -179,9 +179,9 @@ Then run the review again from the start.
 
 ## 📚 Sources
 
-- [SECURITY.md](https://github.com/danielep71/MyTemplate/blob/main/SECURITY.md)
-- [docs/repo_governance/DISTRIBUTION.md](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/DISTRIBUTION.md)
-- [docs/repo_governance/SETTINGS.md](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/SETTINGS.md)
-- [docs/repo_governance/PULL_REQUESTS.md › Dependency updates](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/PULL_REQUESTS.md#-dependency-updates)
-- [docs/setup/REPOSITORY_SETUP.md › Maintain the baseline](https://github.com/danielep71/MyTemplate/blob/main/docs/setup/REPOSITORY_SETUP.md#-maintain-the-baseline)
-- [.github/workflows/codeql.yml](https://github.com/danielep71/MyTemplate/blob/main/.github/workflows/codeql.yml), [scorecard.yml](https://github.com/danielep71/MyTemplate/blob/main/.github/workflows/scorecard.yml), [.github/dependabot.yml](https://github.com/danielep71/MyTemplate/blob/main/.github/dependabot.yml)
+- [SECURITY.md](https://github.com/danielep71/K-TEMPLATE/blob/main/SECURITY.md)
+- [docs/repo_governance/DISTRIBUTION.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/DISTRIBUTION.md)
+- [docs/repo_governance/SETTINGS.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/SETTINGS.md)
+- [docs/repo_governance/PULL_REQUESTS.md › Dependency updates](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/PULL_REQUESTS.md#-dependency-updates)
+- [docs/setup/REPOSITORY_SETUP.md › Maintain the baseline](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/setup/REPOSITORY_SETUP.md#-maintain-the-baseline)
+- [.github/workflows/codeql.yml](https://github.com/danielep71/K-TEMPLATE/blob/main/.github/workflows/codeql.yml), [scorecard.yml](https://github.com/danielep71/K-TEMPLATE/blob/main/.github/workflows/scorecard.yml), [.github/dependabot.yml](https://github.com/danielep71/K-TEMPLATE/blob/main/.github/dependabot.yml)

@@ -9,9 +9,9 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [ISSUE_LABELS.md](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/ISSUE_LABELS.md),
-> [PULL_REQUESTS.md](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/PULL_REQUESTS.md)
-> and [CONTRIBUTING.md](https://github.com/danielep71/MyTemplate/blob/main/CONTRIBUTING.md)
+> 📌 **Guide, not policy.** [ISSUE_LABELS.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/ISSUE_LABELS.md),
+> [PULL_REQUESTS.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/PULL_REQUESTS.md)
+> and [CONTRIBUTING.md](https://github.com/danielep71/K-TEMPLATE/blob/main/CONTRIBUTING.md)
 > govern; where this page differs, the repository wins.
 
 **How work is tracked, triaged, reviewed and closed.** Every change reaches
@@ -211,9 +211,9 @@ GITHUB_TOKEN="$(gh auth token)" python tools/check_issues.py --repository OWNER/
 
 ## 📚 Sources
 
-- [docs/repo_governance/ISSUE_LABELS.md](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/ISSUE_LABELS.md)
-- [docs/repo_governance/PULL_REQUESTS.md](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/PULL_REQUESTS.md)
-- [.github/PULL_REQUEST_TEMPLATE.md](https://github.com/danielep71/MyTemplate/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
-- [.github/ISSUE_TEMPLATE/](https://github.com/danielep71/MyTemplate/tree/main/.github/ISSUE_TEMPLATE)
-- [.github/labels.json](https://github.com/danielep71/MyTemplate/blob/main/.github/labels.json)
-- [CONTRIBUTING.md](https://github.com/danielep71/MyTemplate/blob/main/CONTRIBUTING.md)
+- [docs/repo_governance/ISSUE_LABELS.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/ISSUE_LABELS.md)
+- [docs/repo_governance/PULL_REQUESTS.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/PULL_REQUESTS.md)
+- [.github/PULL_REQUEST_TEMPLATE.md](https://github.com/danielep71/K-TEMPLATE/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
+- [.github/ISSUE_TEMPLATE/](https://github.com/danielep71/K-TEMPLATE/tree/main/.github/ISSUE_TEMPLATE)
+- [.github/labels.json](https://github.com/danielep71/K-TEMPLATE/blob/main/.github/labels.json)
+- [CONTRIBUTING.md](https://github.com/danielep71/K-TEMPLATE/blob/main/CONTRIBUTING.md)

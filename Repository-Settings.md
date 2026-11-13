@@ -10,9 +10,9 @@
 
 </p>
 
-> 📌 **Guide, not policy.** The [settings reference](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/SETTINGS.md),
-> its [JSON configuration](https://github.com/danielep71/MyTemplate/blob/main/docs/setup/repository-settings.json)
-> and the [setup guide](https://github.com/danielep71/MyTemplate/blob/main/docs/setup/REPOSITORY_SETUP.md)
+> 📌 **Guide, not policy.** The [settings reference](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/SETTINGS.md),
+> its [JSON configuration](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/setup/repository-settings.json)
+> and the [setup guide](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/setup/REPOSITORY_SETUP.md)
 > govern; where this page differs, the repository wins.
 
 **The settings baseline, and how `tools/setup_repository.py` previews, applies
@@ -221,7 +221,7 @@ ones a managed ruleset replaces in **Settings → Rules → Rulesets**.
 
 ## 📚 Sources
 
-- [docs/repo_governance/SETTINGS.md](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/SETTINGS.md)
-- [docs/setup/repository-settings.json](https://github.com/danielep71/MyTemplate/blob/main/docs/setup/repository-settings.json)
-- [docs/setup/REPOSITORY_SETUP.md](https://github.com/danielep71/MyTemplate/blob/main/docs/setup/REPOSITORY_SETUP.md)
-- [`tools/setup_repository.py --help`](https://github.com/danielep71/MyTemplate/blob/main/tools/setup_repository.py)
+- [docs/repo_governance/SETTINGS.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/SETTINGS.md)
+- [docs/setup/repository-settings.json](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/setup/repository-settings.json)
+- [docs/setup/REPOSITORY_SETUP.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/setup/REPOSITORY_SETUP.md)
+- [`tools/setup_repository.py --help`](https://github.com/danielep71/K-TEMPLATE/blob/main/tools/setup_repository.py)

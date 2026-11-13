@@ -8,7 +8,7 @@
 
 </p>
 
-> 📌 **Guide, not policy.** The [methodology index](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/README.md)
+> 📌 **Guide, not policy.** The [methodology index](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/README.md)
 > and its guides govern; where this page differs, the repository wins.
 
 **What each methodology guide holds and how to fill it in.** These guides
@@ -23,13 +23,13 @@ its own.
 
 | # | Guide | States |
 | ---: | --- | --- |
-| 1 | 📚 [Sources](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/SOURCES.md) | Every regulatory and technical source a rule relies on, the version used, and whether it was verified |
-| 2 | 🧾 [Data contract](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/DATA_CONTRACT.md) | The input datasets, their layout, units and validation, and how an import is traced |
-| 3 | 🧮 [Calculation contracts](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/CALCULATION_CONTRACTS.md) | For each calculation: inputs, rules with their sources, outputs, limits and failure behaviour |
-| 4 | ✅ [Validation plan](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/VALIDATION_PLAN.md) | Who checks what, reference values, traceability, the evidence record and host behaviour |
-| 5 | 🧪 [Numerical test cases](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/TEST_CASES.md) | The format of synthetic inputs and expected results, with provenance and tolerances |
-| 6 | 📊 [Workbook contract](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/WORKBOOK_CONTRACT.md) | Sheets, code names, defined names and areas, what each operation writes, how a failure marks earlier results |
-| 7 | 🧪 [VBA test harness](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/TEST_HARNESS.md) | The harness, its outcomes, log and certification formats, and the evidence an Excel run leaves |
+| 1 | 📚 [Sources](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/SOURCES.md) | Every regulatory and technical source a rule relies on, the version used, and whether it was verified |
+| 2 | 🧾 [Data contract](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/DATA_CONTRACT.md) | The input datasets, their layout, units and validation, and how an import is traced |
+| 3 | 🧮 [Calculation contracts](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/CALCULATION_CONTRACTS.md) | For each calculation: inputs, rules with their sources, outputs, limits and failure behaviour |
+| 4 | ✅ [Validation plan](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/VALIDATION_PLAN.md) | Who checks what, reference values, traceability, the evidence record and host behaviour |
+| 5 | 🧪 [Numerical test cases](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/TEST_CASES.md) | The format of synthetic inputs and expected results, with provenance and tolerances |
+| 6 | 📊 [Workbook contract](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/WORKBOOK_CONTRACT.md) | Sheets, code names, defined names and areas, what each operation writes, how a failure marks earlier results |
+| 7 | 🧪 [VBA test harness](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/TEST_HARNESS.md) | The harness, its outcomes, log and certification formats, and the evidence an Excel run leaves |
 
 Read the first five in that order: a rule cites a source, consumes the data
 contract's fields, and is validated as the plan describes, with test cases in
@@ -90,7 +90,7 @@ date.
 ## 🧾 Data contract
 
 The datasets and fields are edited in
-[`data-contract.json`](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/data-contract.json),
+[`data-contract.json`](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/data-contract.json),
 never in the generated tables; run `python tools/render_docs.py --write`
 afterwards. Field types are `text`, `integer`, `decimal`, `date`, `boolean` or
 `currency`. A dataset's identifier field is its required `text` field ending
@@ -135,10 +135,10 @@ and `FAILED` statuses, what the build writes, and the protection matrix that
 ## 🧪 Test cases and harness
 
 These two guides define formats and tools, so they have no *Decisions* table.
-[Numerical test cases](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/TEST_CASES.md)
+[Numerical test cases](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/TEST_CASES.md)
 fixes the fixture and expected-result formats, the reference classes,
 tolerances, accuracy contracts and the completeness policy; the
-[VBA test harness](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/TEST_HARNESS.md)
+[VBA test harness](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/TEST_HARNESS.md)
 defines the modules, outcomes, logs, certification and evidence policy. Fill
 them in by adding cases, contracts and project suites, as
 [Testing and Evidence](Testing-and-Evidence) summarizes.
@@ -150,10 +150,10 @@ them in by adding cases, contracts and project suites, as
 
 ## 📚 Sources
 
-- [docs/methodology/README.md](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/README.md)
-- [docs/methodology/SOURCES.md](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/SOURCES.md)
-- [docs/methodology/DATA_CONTRACT.md](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/DATA_CONTRACT.md)
-- [docs/methodology/CALCULATION_CONTRACTS.md](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/CALCULATION_CONTRACTS.md)
-- [docs/methodology/VALIDATION_PLAN.md](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/VALIDATION_PLAN.md)
-- [docs/methodology/WORKBOOK_CONTRACT.md](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/WORKBOOK_CONTRACT.md)
-- [docs/setup/REPOSITORY_SETUP.md › Recommended handover](https://github.com/danielep71/MyTemplate/blob/main/docs/setup/REPOSITORY_SETUP.md#recommended-handover)
+- [docs/methodology/README.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/README.md)
+- [docs/methodology/SOURCES.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/SOURCES.md)
+- [docs/methodology/DATA_CONTRACT.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/DATA_CONTRACT.md)
+- [docs/methodology/CALCULATION_CONTRACTS.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/CALCULATION_CONTRACTS.md)
+- [docs/methodology/VALIDATION_PLAN.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/VALIDATION_PLAN.md)
+- [docs/methodology/WORKBOOK_CONTRACT.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/WORKBOOK_CONTRACT.md)
+- [docs/setup/REPOSITORY_SETUP.md › Recommended handover](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/setup/REPOSITORY_SETUP.md#recommended-handover)

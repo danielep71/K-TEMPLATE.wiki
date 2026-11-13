@@ -9,9 +9,9 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [RELEASING.md](https://github.com/danielep71/MyTemplate/blob/main/RELEASING.md)
+> 📌 **Guide, not policy.** [RELEASING.md](https://github.com/danielep71/K-TEMPLATE/blob/main/RELEASING.md)
 > governs; where this page differs, the repository wins. The release state is
-> in its [*Current status*](https://github.com/danielep71/MyTemplate/blob/main/RELEASING.md#current-status).
+> in its [*Current status*](https://github.com/danielep71/K-TEMPLATE/blob/main/RELEASING.md#current-status).
 
 **How a version is prepared, certified, tagged, published and checked.**
 Nothing is versioned, tagged or published unless I decide it. Closing a
@@ -111,9 +111,9 @@ closed milestone. Open the next milestone first if there is none.
 
 | Record | Template |
 | --- | --- |
-| Release certification: candidate, environment, static gates, regression evidence, artifacts, published release and workbook, deviations, limits, sign-off | [RELEASE_CERTIFICATION.md](https://github.com/danielep71/MyTemplate/blob/main/docs/release/RELEASE_CERTIFICATION.md) |
-| Milestone closeout: sequence, checklist, candidate record, evidence index, file audit, scope statement | [CLOSEOUT.md](https://github.com/danielep71/MyTemplate/blob/main/docs/release/CLOSEOUT.md) |
-| Distribution review | [DISTRIBUTION.md](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/DISTRIBUTION.md) ([summary](Security-and-Supply-Chain#-distribution-review)) |
+| Release certification: candidate, environment, static gates, regression evidence, artifacts, published release and workbook, deviations, limits, sign-off | [RELEASE_CERTIFICATION.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/release/RELEASE_CERTIFICATION.md) |
+| Milestone closeout: sequence, checklist, candidate record, evidence index, file audit, scope statement | [CLOSEOUT.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/release/CLOSEOUT.md) |
+| Distribution review | [DISTRIBUTION.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/DISTRIBUTION.md) ([summary](Security-and-Supply-Chain#-distribution-review)) |
 
 In a certification, write `NOT RUN` with the reason for anything not done: a
 row left empty or marked `NOT RUN` is never a pass.
@@ -206,9 +206,9 @@ exists, its section must equal that section at the tag.
 
 ## 📚 Sources
 
-- [RELEASING.md](https://github.com/danielep71/MyTemplate/blob/main/RELEASING.md)
-- [CHANGELOG.md](https://github.com/danielep71/MyTemplate/blob/main/CHANGELOG.md)
-- [docs/release/RELEASE_CERTIFICATION.md](https://github.com/danielep71/MyTemplate/blob/main/docs/release/RELEASE_CERTIFICATION.md)
-- [docs/release/CLOSEOUT.md](https://github.com/danielep71/MyTemplate/blob/main/docs/release/CLOSEOUT.md)
-- [.github/workflows/release.yml](https://github.com/danielep71/MyTemplate/blob/main/.github/workflows/release.yml)
-- [`tools/release.py --help`](https://github.com/danielep71/MyTemplate/blob/main/tools/release.py)
+- [RELEASING.md](https://github.com/danielep71/K-TEMPLATE/blob/main/RELEASING.md)
+- [CHANGELOG.md](https://github.com/danielep71/K-TEMPLATE/blob/main/CHANGELOG.md)
+- [docs/release/RELEASE_CERTIFICATION.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/release/RELEASE_CERTIFICATION.md)
+- [docs/release/CLOSEOUT.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/release/CLOSEOUT.md)
+- [.github/workflows/release.yml](https://github.com/danielep71/K-TEMPLATE/blob/main/.github/workflows/release.yml)
+- [`tools/release.py --help`](https://github.com/danielep71/K-TEMPLATE/blob/main/tools/release.py)

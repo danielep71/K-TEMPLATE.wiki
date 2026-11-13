@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧰 MyTemplate Wiki
+# 🧰 K-TEMPLATE Wiki
 
 **The starting point for regulatory risk calculation workbooks in Excel VBA**
 
@@ -9,17 +9,17 @@
 [![Python](https://img.shields.io/badge/Tooling-Python_3.11+-3776AB?style=flat-square&logo=python&logoColor=white)](Quality-Gates)
 [![CI](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](Quality-Gates)
 [![Labels](https://img.shields.io/badge/Issue_labels-20-1D76DB?style=flat-square)](Issues-and-Pull-Requests#-labels)
-[![License](https://img.shields.io/badge/License-MPL_2.0-2ea44f?style=flat-square)](https://github.com/danielep71/MyTemplate/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-MPL_2.0-2ea44f?style=flat-square)](https://github.com/danielep71/K-TEMPLATE/blob/main/LICENSE)
 
 </div>
 
 > 📌 **Guide, not policy.** The versioned documents in the
-> [repository](https://github.com/danielep71/MyTemplate) govern: the
-> [README](https://github.com/danielep71/MyTemplate/blob/main/README.md),
-> [INSTALLATION.md](https://github.com/danielep71/MyTemplate/blob/main/INSTALLATION.md),
-> [RELEASING.md](https://github.com/danielep71/MyTemplate/blob/main/RELEASING.md),
-> the [methodology](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/README.md)
-> and the [governance guides](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/README.md).
+> [repository](https://github.com/danielep71/K-TEMPLATE) govern: the
+> [README](https://github.com/danielep71/K-TEMPLATE/blob/main/README.md),
+> [INSTALLATION.md](https://github.com/danielep71/K-TEMPLATE/blob/main/INSTALLATION.md),
+> [RELEASING.md](https://github.com/danielep71/K-TEMPLATE/blob/main/RELEASING.md),
+> the [methodology](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/README.md)
+> and the [governance guides](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/README.md).
 > Where a wiki page differs from them, the repository wins.
 
 I use this template to start repositories for regulatory risk calculation
@@ -33,7 +33,7 @@ guides to fill in, the test harness and its evidence, the release process, and
 the GitHub governance that keeps them honest.
 
 **Release state.** It is recorded in one place, the
-[*Current status*](https://github.com/danielep71/MyTemplate/blob/main/RELEASING.md#current-status)
+[*Current status*](https://github.com/danielep71/K-TEMPLATE/blob/main/RELEASING.md#current-status)
 of `RELEASING.md`, which **Repository integrity** checks against
 `CHANGELOG.md`. This wiki shows no version.
 
@@ -116,18 +116,18 @@ What a project adds to the template, and how its evidence is produced.
 
 | Document | Purpose |
 | --- | --- |
-| [README](https://github.com/danielep71/MyTemplate/blob/main/README.md) | What the template is, what you get, quick start, lifecycle, quality gates |
-| [INSTALLATION.md](https://github.com/danielep71/MyTemplate/blob/main/INSTALLATION.md) | Moving source between the repository and Excel, building, recording an Excel run, upgrades, troubleshooting, removal |
-| [Methodology](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/README.md) | Sources, data contract, calculation and workbook contracts, test cases, harness, validation plan |
-| [Repository governance](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/README.md) | Settings, issue labels, pull requests, traffic, distribution |
-| [Repository setup](https://github.com/danielep71/MyTemplate/blob/main/docs/setup/REPOSITORY_SETUP.md) | Setting up a new repository and what to keep, adapt or remove |
-| [RELEASING.md](https://github.com/danielep71/MyTemplate/blob/main/RELEASING.md) | How a version is prepared, certified and published, and the current status |
-| [CONTRIBUTING.md](https://github.com/danielep71/MyTemplate/blob/main/CONTRIBUTING.md) | Workflow, checks, rules of evidence and pull requests |
-| [SECURITY.md](https://github.com/danielep71/MyTemplate/blob/main/SECURITY.md) | Private vulnerability reporting, runtime risk surface and data handling |
-| [CHANGELOG.md](https://github.com/danielep71/MyTemplate/blob/main/CHANGELOG.md) | Change history |
+| [README](https://github.com/danielep71/K-TEMPLATE/blob/main/README.md) | What the template is, what you get, quick start, lifecycle, quality gates |
+| [INSTALLATION.md](https://github.com/danielep71/K-TEMPLATE/blob/main/INSTALLATION.md) | Moving source between the repository and Excel, building, recording an Excel run, upgrades, troubleshooting, removal |
+| [Methodology](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/README.md) | Sources, data contract, calculation and workbook contracts, test cases, harness, validation plan |
+| [Repository governance](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/README.md) | Settings, issue labels, pull requests, traffic, distribution |
+| [Repository setup](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/setup/REPOSITORY_SETUP.md) | Setting up a new repository and what to keep, adapt or remove |
+| [RELEASING.md](https://github.com/danielep71/K-TEMPLATE/blob/main/RELEASING.md) | How a version is prepared, certified and published, and the current status |
+| [CONTRIBUTING.md](https://github.com/danielep71/K-TEMPLATE/blob/main/CONTRIBUTING.md) | Workflow, checks, rules of evidence and pull requests |
+| [SECURITY.md](https://github.com/danielep71/K-TEMPLATE/blob/main/SECURITY.md) | Private vulnerability reporting, runtime risk surface and data handling |
+| [CHANGELOG.md](https://github.com/danielep71/K-TEMPLATE/blob/main/CHANGELOG.md) | Change history |
 
 ## 📚 Sources
 
-- [README.md](https://github.com/danielep71/MyTemplate/blob/main/README.md)
-- [RELEASING.md](https://github.com/danielep71/MyTemplate/blob/main/RELEASING.md)
-- [docs/repo_governance/README.md](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/README.md)
+- [README.md](https://github.com/danielep71/K-TEMPLATE/blob/main/README.md)
+- [RELEASING.md](https://github.com/danielep71/K-TEMPLATE/blob/main/RELEASING.md)
+- [docs/repo_governance/README.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/README.md)

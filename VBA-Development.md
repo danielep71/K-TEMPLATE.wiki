@@ -9,8 +9,8 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [docs/VBA_HOUSE_STYLE.md](https://github.com/danielep71/MyTemplate/blob/main/docs/VBA_HOUSE_STYLE.md)
-> and [docs/REPOSITORY_STRUCTURE.md](https://github.com/danielep71/MyTemplate/blob/main/docs/REPOSITORY_STRUCTURE.md)
+> 📌 **Guide, not policy.** [docs/VBA_HOUSE_STYLE.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/VBA_HOUSE_STYLE.md)
+> and [docs/REPOSITORY_STRUCTURE.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/REPOSITORY_STRUCTURE.md)
 > govern; where this page differs, the repository wins.
 
 **How the workbook's VBA is named, written, formatted and checked.** The
@@ -171,7 +171,7 @@ security boundary. Each declaration is two tab-separated lines:
 
 A change to the supported API needs an issue and, in the same pull request, an
 update to the inventory, the calculation contract and the tests: it is a
-[contract change](https://github.com/danielep71/MyTemplate/blob/main/CONTRIBUTING.md#-contract-changes).
+[contract change](https://github.com/danielep71/K-TEMPLATE/blob/main/CONTRIBUTING.md#-contract-changes).
 
 ## 🔗 Related
 
@@ -180,8 +180,8 @@ update to the inventory, the calculation contract and the tests: it is a
 
 ## 📚 Sources
 
-- [docs/VBA_HOUSE_STYLE.md](https://github.com/danielep71/MyTemplate/blob/main/docs/VBA_HOUSE_STYLE.md)
-- [docs/REPOSITORY_STRUCTURE.md](https://github.com/danielep71/MyTemplate/blob/main/docs/REPOSITORY_STRUCTURE.md)
-- [docs/PUBLIC_API.txt](https://github.com/danielep71/MyTemplate/blob/main/docs/PUBLIC_API.txt)
-- [`tools/format_vba.py --help`](https://github.com/danielep71/MyTemplate/blob/main/tools/format_vba.py)
-- [CONTRIBUTING.md](https://github.com/danielep71/MyTemplate/blob/main/CONTRIBUTING.md)
+- [docs/VBA_HOUSE_STYLE.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/VBA_HOUSE_STYLE.md)
+- [docs/REPOSITORY_STRUCTURE.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/REPOSITORY_STRUCTURE.md)
+- [docs/PUBLIC_API.txt](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/PUBLIC_API.txt)
+- [`tools/format_vba.py --help`](https://github.com/danielep71/K-TEMPLATE/blob/main/tools/format_vba.py)
+- [CONTRIBUTING.md](https://github.com/danielep71/K-TEMPLATE/blob/main/CONTRIBUTING.md)

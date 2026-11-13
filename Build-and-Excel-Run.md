@@ -9,8 +9,8 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [INSTALLATION.md](https://github.com/danielep71/MyTemplate/blob/main/INSTALLATION.md)
-> and the [harness guide](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/TEST_HARNESS.md)
+> 📌 **Guide, not policy.** [INSTALLATION.md](https://github.com/danielep71/K-TEMPLATE/blob/main/INSTALLATION.md)
+> and the [harness guide](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/TEST_HARNESS.md)
 > govern; where this page differs, the repository wins.
 
 **From one commit to a workbook, an Excel run and evidence that a check binds
@@ -76,7 +76,7 @@ Two builds of the same commit and working tree are byte-identical. Excel
 compiles the project from source when the workbook opens, so the build needs
 no Trust access. The build stops on a form, or on a module too dense for the
 VBA compression format: import those by hand, as INSTALLATION.md's
-[importing VBA into Excel](https://github.com/danielep71/MyTemplate/blob/main/INSTALLATION.md#%EF%B8%8F-importing-vba-into-excel)
+[importing VBA into Excel](https://github.com/danielep71/K-TEMPLATE/blob/main/INSTALLATION.md#%EF%B8%8F-importing-vba-into-excel)
 describes. Changes made in the VBE are not read back: export them, then build
 again.
 
@@ -126,7 +126,7 @@ compiles on demand only the modules the run calls, recorded as
 6. Export every VBA component into `exported\`, without editing it.
 7. Close the workbook and bind the export to it:
    `python tools/devbuild/export_manifest.py test-results/build/Workbook-development.xlsm test-results/excel-run`.
-8. Write `host.txt` as the [host record](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/TEST_HARNESS.md#host-record)
+8. Write `host.txt` as the [host record](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/TEST_HARNESS.md#host-record)
    defines it, reading `AutomationSecurity` and the Trust access setting
    without changing them; write `compile=PASS` only if step 4 completed.
 9. Run the check below.
@@ -163,7 +163,7 @@ others:
 A PASS says the evidence is consistent with the commit. It validates a
 calculation only as far as its accuracy contracts and their reference values
 do; the template's illustrative contract validates none. The full table is in
-[INSTALLATION.md › Recording an Excel run](https://github.com/danielep71/MyTemplate/blob/main/INSTALLATION.md#recording-an-excel-run).
+[INSTALLATION.md › Recording an Excel run](https://github.com/danielep71/K-TEMPLATE/blob/main/INSTALLATION.md#recording-an-excel-run).
 
 ### The evidence policy
 
@@ -208,7 +208,7 @@ bitness and policy. The validation plan records each one:
 
 A measurement holds only for the host it names. An `assumed` entry is listed
 under *Limits* in the release certification until it is measured
-([register](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/VALIDATION_PLAN.md#host-behaviour)).
+([register](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/VALIDATION_PLAN.md#host-behaviour)).
 
 ## 🔄 Upgrading a workbook
 
@@ -227,10 +227,10 @@ a defect.
 
 ## 📚 Sources
 
-- [INSTALLATION.md](https://github.com/danielep71/MyTemplate/blob/main/INSTALLATION.md)
-- [docs/methodology/TEST_HARNESS.md](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/TEST_HARNESS.md)
-- [docs/methodology/VALIDATION_PLAN.md › Host behaviour](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/VALIDATION_PLAN.md#host-behaviour)
-- [docs/methodology/WORKBOOK_CONTRACT.md › Build](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/WORKBOOK_CONTRACT.md#build)
-- [.github/excel-evidence-policy.json](https://github.com/danielep71/MyTemplate/blob/main/.github/excel-evidence-policy.json)
-- [SECURITY.md › Runtime risk surface](https://github.com/danielep71/MyTemplate/blob/main/SECURITY.md#%EF%B8%8F-runtime-risk-surface)
-- `--help` of [`build_workbook.py`](https://github.com/danielep71/MyTemplate/blob/main/tools/devbuild/build_workbook.py), [`excel_run.py`](https://github.com/danielep71/MyTemplate/blob/main/tools/devbuild/excel_run.py), [`check_excel_run.py`](https://github.com/danielep71/MyTemplate/blob/main/tools/check_excel_run.py) and [`lo_smoke.py`](https://github.com/danielep71/MyTemplate/blob/main/tools/devbuild/lo_smoke.py)
+- [INSTALLATION.md](https://github.com/danielep71/K-TEMPLATE/blob/main/INSTALLATION.md)
+- [docs/methodology/TEST_HARNESS.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/TEST_HARNESS.md)
+- [docs/methodology/VALIDATION_PLAN.md › Host behaviour](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/VALIDATION_PLAN.md#host-behaviour)
+- [docs/methodology/WORKBOOK_CONTRACT.md › Build](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/WORKBOOK_CONTRACT.md#build)
+- [.github/excel-evidence-policy.json](https://github.com/danielep71/K-TEMPLATE/blob/main/.github/excel-evidence-policy.json)
+- [SECURITY.md › Runtime risk surface](https://github.com/danielep71/K-TEMPLATE/blob/main/SECURITY.md#%EF%B8%8F-runtime-risk-surface)
+- `--help` of [`build_workbook.py`](https://github.com/danielep71/K-TEMPLATE/blob/main/tools/devbuild/build_workbook.py), [`excel_run.py`](https://github.com/danielep71/K-TEMPLATE/blob/main/tools/devbuild/excel_run.py), [`check_excel_run.py`](https://github.com/danielep71/K-TEMPLATE/blob/main/tools/check_excel_run.py) and [`lo_smoke.py`](https://github.com/danielep71/K-TEMPLATE/blob/main/tools/devbuild/lo_smoke.py)

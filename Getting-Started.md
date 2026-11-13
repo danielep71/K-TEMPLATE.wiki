@@ -8,8 +8,8 @@
 
 </p>
 
-> 📌 **Guide, not policy.** The [README](https://github.com/danielep71/MyTemplate/blob/main/README.md#-start-a-new-repository)
-> and the [repository setup guide](https://github.com/danielep71/MyTemplate/blob/main/docs/setup/REPOSITORY_SETUP.md)
+> 📌 **Guide, not policy.** The [README](https://github.com/danielep71/K-TEMPLATE/blob/main/README.md#-start-a-new-repository)
+> and the [repository setup guide](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/setup/REPOSITORY_SETUP.md)
 > govern; where this page differs, the repository wins.
 
 **From "Use this template" to a configured repository whose checks pass.**
@@ -130,7 +130,7 @@ The **Traffic history** workflow does nothing until the repository variable
 an `analytics` environment limited to the default branch, a GitHub App with
 only **Administration: Read-only**, its client ID and private key in that
 environment, the variable, and a manual run. The steps are in
-[TRAFFIC.md › Enabling](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/TRAFFIC.md#-enabling).
+[TRAFFIC.md › Enabling](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/TRAFFIC.md#-enabling).
 If you never enable it, point the README badges at the new repository or remove
 them.
 
@@ -140,7 +140,7 @@ When Codex reviews pull requests, it runs when a pull request is opened or a
 draft is marked ready. It needs an environment for the repository in its
 settings; without one it answers with a request to create an environment
 instead of reviewing
-([PULL_REQUESTS.md](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/PULL_REQUESTS.md#-final-head-review)).
+([PULL_REQUESTS.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/PULL_REQUESTS.md#-final-head-review)).
 
 ---
 
@@ -163,7 +163,7 @@ instead of reviewing
 
 The full table, with the reason for each row and what to change together, is
 the setup guide's
-[Recommended handover](https://github.com/danielep71/MyTemplate/blob/main/docs/setup/REPOSITORY_SETUP.md#recommended-handover).
+[Recommended handover](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/setup/REPOSITORY_SETUP.md#recommended-handover).
 
 <details>
 <summary><b>Retiring the setup tooling in a generated repository</b></summary>
@@ -193,9 +193,9 @@ keep waiting for that check and block merges.
 
 ## 📚 Sources
 
-- [README.md › Start a new repository](https://github.com/danielep71/MyTemplate/blob/main/README.md#-start-a-new-repository)
-- [docs/setup/REPOSITORY_SETUP.md](https://github.com/danielep71/MyTemplate/blob/main/docs/setup/REPOSITORY_SETUP.md)
-- [docs/repo_governance/ISSUE_LABELS.md](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/ISSUE_LABELS.md)
-- [docs/repo_governance/TRAFFIC.md](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/TRAFFIC.md)
-- [docs/repo_governance/PULL_REQUESTS.md](https://github.com/danielep71/MyTemplate/blob/main/docs/repo_governance/PULL_REQUESTS.md)
-- [`tools/initialize_repository.py --help`](https://github.com/danielep71/MyTemplate/blob/main/tools/initialize_repository.py)
+- [README.md › Start a new repository](https://github.com/danielep71/K-TEMPLATE/blob/main/README.md#-start-a-new-repository)
+- [docs/setup/REPOSITORY_SETUP.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/setup/REPOSITORY_SETUP.md)
+- [docs/repo_governance/ISSUE_LABELS.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/ISSUE_LABELS.md)
+- [docs/repo_governance/TRAFFIC.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/TRAFFIC.md)
+- [docs/repo_governance/PULL_REQUESTS.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/repo_governance/PULL_REQUESTS.md)
+- [`tools/initialize_repository.py --help`](https://github.com/danielep71/K-TEMPLATE/blob/main/tools/initialize_repository.py)

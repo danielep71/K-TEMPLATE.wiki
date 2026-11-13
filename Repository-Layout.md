@@ -8,7 +8,7 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [docs/REPOSITORY_STRUCTURE.md](https://github.com/danielep71/MyTemplate/blob/main/docs/REPOSITORY_STRUCTURE.md)
+> 📌 **Guide, not policy.** [docs/REPOSITORY_STRUCTURE.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/REPOSITORY_STRUCTURE.md)
 > governs; where this page differs, the repository wins.
 
 **Where each kind of file lives, which paths are reserved, and which
@@ -132,6 +132,6 @@ complete ([Methodology Guides](Methodology-Guides)).
 
 ## 📚 Sources
 
-- [docs/REPOSITORY_STRUCTURE.md](https://github.com/danielep71/MyTemplate/blob/main/docs/REPOSITORY_STRUCTURE.md)
-- [README.md › Repository structure](https://github.com/danielep71/MyTemplate/blob/main/README.md#-repository-structure)
-- [docs/PUBLIC_API.txt](https://github.com/danielep71/MyTemplate/blob/main/docs/PUBLIC_API.txt)
+- [docs/REPOSITORY_STRUCTURE.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/REPOSITORY_STRUCTURE.md)
+- [README.md › Repository structure](https://github.com/danielep71/K-TEMPLATE/blob/main/README.md#-repository-structure)
+- [docs/PUBLIC_API.txt](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/PUBLIC_API.txt)

@@ -9,9 +9,9 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [TEST_HARNESS.md](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/TEST_HARNESS.md),
-> [TEST_CASES.md](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/TEST_CASES.md)
-> and [VALIDATION_PLAN.md](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/VALIDATION_PLAN.md)
+> 📌 **Guide, not policy.** [TEST_HARNESS.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/TEST_HARNESS.md),
+> [TEST_CASES.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/TEST_CASES.md)
+> and [VALIDATION_PLAN.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/VALIDATION_PLAN.md)
 > govern; where this page differs, the repository wins.
 
 **What the tests are, where their expected values come from, and what each
@@ -182,8 +182,8 @@ lists every rule that is implemented but not validated.
 
 ## 📚 Sources
 
-- [docs/methodology/TEST_HARNESS.md](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/TEST_HARNESS.md)
-- [docs/methodology/TEST_CASES.md](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/TEST_CASES.md)
-- [docs/methodology/VALIDATION_PLAN.md](https://github.com/danielep71/MyTemplate/blob/main/docs/methodology/VALIDATION_PLAN.md)
-- [CONTRIBUTING.md › Rules of evidence](https://github.com/danielep71/MyTemplate/blob/main/CONTRIBUTING.md#-rules-of-evidence)
-- [tests/](https://github.com/danielep71/MyTemplate/tree/main/tests) and [.github/excel-evidence-policy.json](https://github.com/danielep71/MyTemplate/blob/main/.github/excel-evidence-policy.json)
+- [docs/methodology/TEST_HARNESS.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/TEST_HARNESS.md)
+- [docs/methodology/TEST_CASES.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/TEST_CASES.md)
+- [docs/methodology/VALIDATION_PLAN.md](https://github.com/danielep71/K-TEMPLATE/blob/main/docs/methodology/VALIDATION_PLAN.md)
+- [CONTRIBUTING.md › Rules of evidence](https://github.com/danielep71/K-TEMPLATE/blob/main/CONTRIBUTING.md#-rules-of-evidence)
+- [tests/](https://github.com/danielep71/K-TEMPLATE/tree/main/tests) and [.github/excel-evidence-policy.json](https://github.com/danielep71/K-TEMPLATE/blob/main/.github/excel-evidence-policy.json)
